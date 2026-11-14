@@ -1,36 +1,35 @@
-import Header from './component/Header'
-import Hero from './component/Hero'
-import TripCard from './component/TripCard'
-import { FEATURED_TRIPS } from './data/trips'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import SiteHeader from './components/SiteHeader'
+import CrescentFooter from './components/CrescentFooter'
+import Home from './pages/Home'
+import TripDetails from './pages/TripDetails'
+import Destinations from './pages/Destinations'
+import Accommodations from './pages/Accommodations'
+import AccommodationDetails from './pages/AccommodationDetails'
+import About from './pages/About'
+import Contact from './pages/Contact'
+import InternationalTours from './pages/InternationalTours'
+import { LanguageProvider } from './components/LanguageContext'
 
 export default function App() {
   return (
-    <main>
-      <Header />
-      <Hero />
-
-      <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '60px 24px' }}>
-        <div style={{ textAlign: 'right', marginBottom: '32px' }}>
-          <span style={{ color: '#34d399', fontSize: '0.85rem', fontWeight: 600 }}>
-            مقاصد محبوب و منتخب
-          </span>
-          <h2 style={{ fontSize: '2rem', fontWeight: 800, marginTop: '8px', color: '#fff' }}>
-            تجربه‌های بی‌نظیر طبیعت‌گردی
-          </h2>
+    <LanguageProvider>
+      <BrowserRouter>
+        <div className="min-h-screen overflow-x-clip bg-[var(--page-bg)] text-slate-100">
+          <SiteHeader />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/destinations" element={<Destinations />} />
+            <Route path="/trip/:slug" element={<TripDetails />} />
+            <Route path="/accommodations" element={<Accommodations />} />
+            <Route path="/accommodations/:slug" element={<AccommodationDetails />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/international" element={<InternationalTours />} />
+          </Routes>
+          <CrescentFooter />
         </div>
-
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-            gap: '24px',
-          }}
-        >
-          {FEATURED_TRIPS.map((trip) => (
-            <TripCard key={trip.id} trip={trip} />
-          ))}
-        </div>
-      </section>
-    </main>
+      </BrowserRouter>
+    </LanguageProvider>
   )
 }
