@@ -9,7 +9,9 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-[var(--page-bg)]">
       <HeroSection />
-      <CategoryBar />
+      <div className="mt-8 sm:mt-10">
+        <CategoryBar />
+      </div>
       <DestinationCards limit={4} />
       <CampingSection />
       <PhotographerService />

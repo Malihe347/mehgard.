@@ -8,6 +8,7 @@ import Accommodations from './pages/Accommodations'
 import AccommodationDetails from './pages/AccommodationDetails'
 import About from './pages/About'
 import Contact from './pages/Contact'
+import Reviews from './pages/Reviews'
 import InternationalTours from './pages/InternationalTours'
 import { LanguageProvider } from './components/LanguageContext'
 
@@ -25,6 +26,7 @@ export default function App() {
             <Route path="/accommodations/:slug" element={<AccommodationDetails />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/reviews" element={<Reviews />} />
             <Route path="/international" element={<InternationalTours />} />
           </Routes>
           <CrescentFooter />

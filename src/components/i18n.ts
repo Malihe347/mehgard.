@@ -103,7 +103,7 @@ categories: [
     about: {
       kicker: 'About Us',
       title: 'The story behind TourGuide',
-      image: '/img/home04.jpg',
+      image: '/img/operator01.jpg',
       imageAlt: 'Travel guide in nature',
       paragraphs: [
         'TourGuide began with a love for nature and responsible travel, where every route was meant to become a meaningful experience rather than just a trip.',
