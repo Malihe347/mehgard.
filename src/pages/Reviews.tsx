@@ -2,7 +2,7 @@
 
 export default function Reviews() {
   return (
-    <main className="min-h-screen bg-[var(--page-bg)]">
+    <main className="min-h-screen bg-transparent">
       <TravelerReviews />
     </main>
   )

@@ -13,7 +13,7 @@ export default function AccommodationDetails() {
 
   if (!stay) {
     return (
-      <div className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-6 pt-32 text-[#121A05]">
+      <div className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-6 pt-32 text-[#c6c7c4]">
         <h1 className="text-2xl font-bold">{ui.notFound}</h1>
         <Link to="/accommodations" className="rounded-full bg-[var(--card-bg)] px-5 py-2.5 text-sm font-semibold text-white">{ui.back}</Link>
       </div>
@@ -24,7 +24,7 @@ export default function AccommodationDetails() {
   return (
     <main className="pb-16 pt-28 sm:pt-32">
       <div className="page-container">
-        <Link to="/accommodations" className="inline-flex rounded-full border border-black/10 bg-white/35 px-4 py-2 text-sm font-semibold text-[#121A05] backdrop-blur">{ui.back}</Link>
+        <Link to="/accommodations" className="inline-flex rounded-full border border-black/10 bg-white/35 px-4 py-2 text-sm font-semibold text-[#c6c7c4] backdrop-blur">{ui.back}</Link>
         <div className="mt-6 grid gap-8 lg:grid-cols-[1.4fr_.8fr]">
           <div className="space-y-6">
             <section className="overflow-hidden rounded-[2rem] border border-white/10 bg-[var(--card-bg)] shadow-xl">

@@ -31,7 +31,7 @@ export default function DestinationCards({ limit }: DestinationCardsProps) {
     <section id="destinations" className="py-16">
       <div className="page-container mb-8">
         <span className="text-sm font-semibold text-emerald-300">{t.kicker}</span>
-        <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#121A05] font-['Vazirmatn','Inter',sans-serif] sm:text-3xl sm:font-extrabold sm:leading-normal sm:italic">{t.title}</h2>
+        <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#c6c7c4] font-['Vazirmatn','Inter',sans-serif] sm:text-3xl sm:font-extrabold sm:leading-normal sm:italic">{t.title}</h2>
       </div>
 
       <div className="page-container relative">

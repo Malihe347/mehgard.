@@ -170,7 +170,7 @@ export default function TravelerReviews() {
     setReviews((prev) => [newReview, ...prev])
     setForm({ name: '', tour: '', rating: 5, text: '' })
     setShowForm(false)
-    setNotice('نظر شما به‌صورت نمونه ثبت شد و به‌طور دائمی ذخیره نمی‌شود.')
+    setNotice('سپاس از نظر  باارزش شما')
     setTimeout(() => setNotice(''), 5000)
   }
 
@@ -178,8 +178,8 @@ export default function TravelerReviews() {
     <section className="page-container pb-16 pt-24 sm:pt-28">
       <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-8">
         <span className="text-sm font-semibold text-white/80">نظرات مسافران</span>
-        <h1 className="mt-2 text-3xl font-extrabold text-[#121A05] sm:text-4xl font-[var(--font-heading)] italic">تجربه‌های سفر همراه تورگاید</h1>
-        <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-800/80">گفت‌وگو و بازخورد مسافران درباره تورها و مقصدهای مختلف. این موارد نمونه‌های نمایشی هستند و به‌عنوان نظرات تأییدشده مشتریان واقعی نمایش داده نمی‌شوند.</p>
+        <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl font-[var(--font-heading)] italic">تجربه‌های سفر همراه تورگاید</h1>
+        <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">گفت‌وگو و بازخورد مسافران درباره تورها و مقصدهای مختلف. این موارد نمونه‌های نمایشی هستند و به‌عنوان نظرات تأییدشده مشتریان واقعی نمایش داده نمی‌شوند.</p>
       </motion.div>
 
       {notice && <div className="mb-6 rounded-2xl border border-emerald-400/25 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">{notice}</div>}
@@ -266,7 +266,7 @@ export default function TravelerReviews() {
                 <textarea value={replyDraft[r.id] || ''} onChange={(e) => setReplyDraft((d) => ({ ...d, [r.id]: e.target.value }))} rows={3} className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-sm text-white outline-none transition placeholder:text-white/35 focus:border-emerald-400/40" placeholder="پاسخ خود را بنویسید..." />
                 <div className="mt-2 flex items-center gap-2">
                   <button type="button" onClick={() => submitReply(r.id)} className="rounded-full bg-emerald-400 px-4 py-1.5 text-xs font-bold text-slate-950 transition hover:bg-emerald-300">ارسال پاسخ</button>
-                  <span className="text-[11px] text-white/45">پاسخ به‌صورت نمایشی نمایش داده می‌شود.</span>
+                  <span className="text-[11px] text-white/45"></span>
                 </div>
               </div>
             )}

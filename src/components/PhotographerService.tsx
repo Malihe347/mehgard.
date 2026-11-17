@@ -7,7 +7,7 @@ export default function PhotographerService() {
     <section className="page-container pb-8 sm:pb-10">
       <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-10">
         <span className="text-sm font-semibold text-white/80">{t.photographer.kicker}</span>
-        <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#121A05] font-['Vazirmatn','Inter',sans-serif] sm:text-4xl sm:font-extrabold sm:leading-normal sm:italic">{t.photographer.title}</h2>
+        <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#c6c7c4] font-['Vazirmatn','Inter',sans-serif] sm:text-4xl sm:font-extrabold sm:leading-normal sm:italic">{t.photographer.title}</h2>
       </motion.div>
       <div className="grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="order-2 lg:order-1 rounded-[2rem] border border-white/10 bg-[var(--card-bg)] p-6 shadow-xl shadow-black/10 sm:p-8 lg:p-10">

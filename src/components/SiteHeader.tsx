@@ -7,12 +7,12 @@ export default function SiteHeader() {
   const { lang, setLang, t } = useLang()
   const [open, setOpen] = useState(false)
 const links = [
-    { to: '/', label: t.nav.home },
+    { to: '/contact', label: t.nav.contact },
     { to: '/destinations', label: t.nav.destinations },
     { to: '/accommodations', label: t.nav.stays },
     { to: '/about', label: t.nav.about },
     { to: '/reviews', label: 'Traveler Reviews' },
-    { to: '/contact', label: t.nav.contact },
+    { to: '/', label: t.nav.home },
   ]
   return (
     <motion.header initial={{ y: -24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.6 }} className="absolute inset-x-0 top-0 z-40">

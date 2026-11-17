@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+﻿import { Link } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import { useLang } from './LanguageContext'
 
@@ -36,8 +36,8 @@ export default function CrescentFooter() {
     { to: '/contact', label: t.nav.contact },
   ]
   const labels = lang === 'fa'
-    ? { contact: 'تماس و اعتماد', trust: 'نماد اعتماد الکترونیک', trustHint: 'برای نمایش اینماد، تصویر/لینک تأیید را ارائه دهید.', address: 'آدرس', addressHint: 'آدرس کامل کسب‌وکار ارائه نشده است.', phone: 'تلفن', email: 'ایمیل', whatsapp: 'واتساپ' }
-    : { contact: 'Contact & Trust', trust: 'Electronic Trust Symbol (Enamad)', trustHint: 'Provide the Enamad image/verification link to display it.', address: 'Address', addressHint: 'Full business address not provided.', phone: 'Phone', email: 'Email', whatsapp: 'WhatsApp' }
+    ? { contact: 'تماس و اعتماد', trust: 'نماد اعتماد الکترونیکی', trustHint: 'در نسخه دمو نمایش داده نمی‌شود (نیازمند تأیید/لینک رسمی).', address: 'آدرس', addressHint: 'آدرس کامل کسب‌وکار ارائه نشده است.', phone: 'تلفن', email: 'ایمیل', whatsapp: 'واتساپ' }
+    : { contact: 'Contact & Trust', trust: 'Electronic Trust Symbol (Enamad)', trustHint: 'Not displayed in demo version (requires official verification/link).', address: 'Address', addressHint: 'Full business address not provided.', phone: 'Phone', email: 'Email', whatsapp: 'WhatsApp' }
 
   return (
     <footer className="relative mt-4 overflow-hidden bg-[var(--card-bg)] pt-12 sm:mt-8 sm:pt-16 sm:pt-20">
@@ -51,6 +51,7 @@ export default function CrescentFooter() {
               <div className="text-xs font-semibold text-emerald-300 sm:text-sm">{t.footer.quick}</div>
               <ul className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1 sm:mt-3">{links.map((l) => <li key={l.to}><Link to={l.to} className="text-xs text-white/70 transition hover:text-white sm:text-sm">{l.label}</Link></li>)}</ul>
             </div>
+            <p className="mt-3 text-[11px] leading-5 text-white/45">{labels.trust}: {labels.trustHint}</p>
           </div>
 
           <div>

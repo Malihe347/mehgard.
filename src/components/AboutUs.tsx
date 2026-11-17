@@ -7,7 +7,7 @@ export default function AboutUs() {
     <section id="about" className="page-container py-16 sm:py-20">
       <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-10">
         <span className="text-sm font-semibold text-white/80">{t.about.kicker}</span>
-        <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#121A05] font-['Vazirmatn','Inter',sans-serif] sm:text-4xl sm:font-extrabold sm:leading-normal sm:italic">{t.about.title}</h2>
+        <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#c6c7c4] font-['Vazirmatn','Inter',sans-serif] sm:text-4xl sm:font-extrabold sm:leading-normal sm:italic">{t.about.title}</h2>
       </motion.div>
       <div className="grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mx-auto w-full max-w-md lg:mx-0 lg:max-w-none">

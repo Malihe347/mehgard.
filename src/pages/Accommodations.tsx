@@ -7,9 +7,9 @@ export default function Accommodations() {
   return (
     <main className="page-container pb-16 pt-40 sm:pt-44">
       <div className="mb-10">
-        <span className="text-sm font-semibold text-[#121A05]">{t.staysPage.kicker}</span>
-        <h1 className="mt-2 text-3xl font-extrabold text-[#121A05] sm:text-4xl">{t.staysPage.title}</h1>
-        <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-800/80">{t.staysPage.desc}</p>
+        <span className="text-sm font-semibold text-[#c6c7c4]">{t.staysPage.kicker}</span>
+        <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl">{t.staysPage.title}</h1>
+        <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4]">{t.staysPage.desc}</p>
       </div>
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {accommodations.map((stay) => {

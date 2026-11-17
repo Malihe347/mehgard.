@@ -16,7 +16,7 @@ export default function App() {
   return (
     <LanguageProvider>
       <BrowserRouter>
-        <div className="min-h-screen overflow-x-clip bg-[var(--page-bg)] text-slate-100">
+        <div className="min-h-screen bg-transparent text-slate-100">
           <SiteHeader />
           <Routes>
             <Route path="/" element={<Home />} />

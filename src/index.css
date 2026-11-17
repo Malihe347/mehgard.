@@ -3,7 +3,7 @@
 :root {
   color-scheme: dark;
   --page-gutter: clamp(1rem, 3vw, 2.5rem);
-  --page-bg: #a3b18a;
+  --page-bg: #fbfdf818;
   --card-bg: #121a05;
   --font-heading: 'Playfair Display', 'Lora', Georgia, serif;
   --font-body: 'Inter', system-ui, "Segoe UI", Roboto, sans-serif;
@@ -11,12 +11,20 @@
 
 html {
   scroll-behavior: smooth;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('/img/back01.jpg'),
+    url('/img/back02.jpg');
+  background-size: cover, cover, cover;
+  background-position: center, center, center;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-attachment: fixed;
 }
 
 body {
   margin: 0;
   font-family: var(--font-body);
-  background: var(--page-bg);
+  background: transparent;
   color: #e5e7eb;
 }
 
@@ -43,4 +51,3 @@ body {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
-
