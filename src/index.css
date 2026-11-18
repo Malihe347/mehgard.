@@ -1,10 +1,17 @@
 @import "tailwindcss";
 
+@theme {
+  --color-green: #637545;
+  --color-green-dark: #455230;
+  --color-green-soft: #9BA685;
+  --color-sage: #9BA685;
+}
+
 :root {
   color-scheme: dark;
   --page-gutter: clamp(1rem, 3vw, 2.5rem);
   --page-bg: #fbfdf818;
-  --card-bg: #121a05;
+  --card-bg: #455230;
   --font-heading: 'Playfair Display', 'Lora', Georgia, serif;
   --font-body: 'Inter', system-ui, "Segoe UI", Roboto, sans-serif;
 }

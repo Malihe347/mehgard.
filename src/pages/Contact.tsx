@@ -96,7 +96,7 @@ export default function Contact() {
 
   const fieldClass = (key: keyof Form) =>
     `mt-2 w-full rounded-xl border px-4 py-3 text-white outline-none placeholder:text-white/40 transition ${
-      errors[key] ? 'border-red-500 bg-red-500/5' : 'border-white/15 bg-white/10 focus:border-emerald-400/40'
+      errors[key] ? 'border-red-500 bg-red-500/5' : 'border-white/15 bg-white/10 focus:border-sage/40'
     }`
 
   return (
@@ -106,7 +106,7 @@ export default function Contact() {
       <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">{t.contactPage.desc}</p>
       <form className="mt-8 max-w-2xl rounded-[2rem] border border-white/10 bg-[var(--card-bg)] p-6 text-white sm:p-8" onSubmit={onSubmit} noValidate>
         {success && (
-          <div className="mb-5 rounded-xl border border-emerald-400/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">
+          <div className="mb-5 rounded-xl border border-sage/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">
             {success}
           </div>
         )}
@@ -160,7 +160,7 @@ export default function Contact() {
           <input
             value={form.subject}
             onChange={(e) => setField('subject', e.target.value)}
-            className="mt-2 w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-white outline-none transition focus:border-emerald-400/40"
+            className="mt-2 w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-white outline-none transition focus:border-sage/40"
           />
         </label>
 
@@ -180,7 +180,7 @@ export default function Contact() {
         <button
           type="submit"
           disabled={loading}
-          className="mt-6 rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-emerald-300 disabled:cursor-not-allowed disabled:opacity-60"
+          className="mt-6 rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-sage disabled:cursor-not-allowed disabled:opacity-60"
         >
           {loading ? labels.sending : t.contactPage.send}
         </button>

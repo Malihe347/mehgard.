@@ -48,14 +48,14 @@ export default function CrescentFooter() {
             <div className="text-base font-bold text-white sm:text-lg sm:text-xl">{t.brand}</div>
             <p className="mt-1 max-w-sm text-xs leading-6 text-white/65 sm:mt-3 sm:text-sm">{t.footer.tagline}</p>
             <div className="mt-3 sm:mt-5">
-              <div className="text-xs font-semibold text-emerald-300 sm:text-sm">{t.footer.quick}</div>
+              <div className="text-xs font-semibold text-sage sm:text-sm">{t.footer.quick}</div>
               <ul className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1 sm:mt-3">{links.map((l) => <li key={l.to}><Link to={l.to} className="text-xs text-white/70 transition hover:text-white sm:text-sm">{l.label}</Link></li>)}</ul>
             </div>
             <p className="mt-3 text-[11px] leading-5 text-white/45">{labels.trust}: {labels.trustHint}</p>
           </div>
 
           <div>
-            <div className="text-xs font-semibold text-emerald-300 sm:text-sm">{labels.contact}</div>
+            <div className="text-xs font-semibold text-sage sm:text-sm">{labels.contact}</div>
             <div className="mt-2 space-y-2 sm:mt-4 sm:space-y-3">
               <a href="tel:011234567" className="block transition hover:text-white"><IconWrap label={`${labels.phone}: 011234567`}><Phone /></IconWrap></a>
               <Link to="/contact" className="block transition hover:text-white"><IconWrap label={labels.email}><Mail /></IconWrap></Link>

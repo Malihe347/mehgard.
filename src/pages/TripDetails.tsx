@@ -52,7 +52,7 @@ export default function TripDetails() {
     return (
       <div className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-6 text-white">
         <h2 className="text-2xl font-bold">{ui.notFound}</h2>
-        <button type="button" onClick={() => navigate('/', { state: { scrollTo: 'destinations' } })} className="rounded-full bg-emerald-400 px-5 py-2.5 text-sm font-semibold text-slate-950">{lang === 'fa' ? 'بازگشت به مقصدها' : 'Back to destinations'}</button>
+        <button type="button" onClick={() => navigate('/', { state: { scrollTo: 'destinations' } })} className="rounded-full bg-sage px-5 py-2.5 text-sm font-semibold text-slate-950">{lang === 'fa' ? 'بازگشت به مقصدها' : 'Back to destinations'}</button>
       </div>
     )
   }
@@ -82,7 +82,7 @@ export default function TripDetails() {
         <img src={trip.imageUrl} alt={c.title} className="h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-[var(--page-bg)] via-black/30 to-black/25" />
         <div className="page-container absolute inset-x-0 bottom-0 pb-8">
-          <span className="inline-flex rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-semibold text-emerald-200">{c.tag}</span>
+          <span className="inline-flex rounded-full bg-sage/15 px-3 py-1 text-xs font-semibold text-emerald-200">{c.tag}</span>
           <h1 className="mt-3 text-3xl font-extrabold text-white sm:text-5xl">{c.title}</h1>
           <p className="mt-3 text-sm text-white/75 sm:text-base">{c.location} · {c.duration} · ★ {trip.rating.toFixed(2)}</p>
         </div>
@@ -104,7 +104,7 @@ export default function TripDetails() {
           <section className="rounded-[1.75rem] border border-white/10 bg-[var(--card-bg)] p-6">
             <h2 className="text-xl font-bold text-white">{ui.about}</h2>
             <p className="mt-4 leading-8 text-white/72">{c.description}</p>
-            <h3 className="mt-6 text-sm font-semibold text-emerald-300">{ui.highlights}</h3>
+            <h3 className="mt-6 text-sm font-semibold text-sage">{ui.highlights}</h3>
             <div className="mt-3 flex flex-wrap gap-2">
               {c.highlights.map((h) => <span key={h} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-white/75">{h}</span>)}
             </div>
@@ -122,7 +122,7 @@ export default function TripDetails() {
             <div className="mt-4 space-y-3">
               {c.itinerary.map((it) => (
                 <div key={it.day} className="rounded-2xl border border-white/10 bg-black/10 p-4">
-                  <div className="text-sm font-semibold text-emerald-300">{it.day}</div>
+                  <div className="text-sm font-semibold text-sage">{it.day}</div>
                   <p className="mt-1 text-sm leading-6 text-white/70">{it.text}</p>
                 </div>
               ))}
@@ -149,7 +149,7 @@ export default function TripDetails() {
         <aside>
           <div className="sticky top-6 rounded-[1.75rem] border border-white/10 bg-[var(--card-bg)] p-6 shadow-2xl">
             <div className="text-xs text-white/50">{ui.perPerson}</div>
-            <div className="mt-1 text-2xl font-extrabold text-emerald-300">{c.price}</div>
+            <div className="mt-1 text-2xl font-extrabold text-sage">{c.price}</div>
             <div className="mt-6 space-y-3 text-sm">
               <Row k={lang === 'fa' ? 'تاریخ شروع/پایان' : 'Start / End dates'} v={c.dates} />
               <Row k={lang === 'fa' ? 'زمان حرکت' : 'Departure'} v={c.departure} />
@@ -164,7 +164,7 @@ export default function TripDetails() {
                 {demoNotice}
               </div>
             )}
-            <button type="button" onClick={handleDemoBook} disabled={processing} className="mt-6 w-full rounded-full bg-emerald-400 px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-emerald-300 disabled:cursor-not-allowed disabled:opacity-60">{processing ? ui.processing : ui.book}</button>
+            <button type="button" onClick={handleDemoBook} disabled={processing} className="mt-6 w-full rounded-full bg-sage px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-sage disabled:cursor-not-allowed disabled:opacity-60">{processing ? ui.processing : ui.book}</button>
           </div>
         </aside>
       </div>

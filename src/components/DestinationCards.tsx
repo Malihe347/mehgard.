@@ -30,7 +30,7 @@ export default function DestinationCards({ limit }: DestinationCardsProps) {
   return (
     <section id="destinations" className="py-16">
       <div className="page-container mb-8">
-        <span className="text-sm font-semibold text-emerald-300">{t.kicker}</span>
+        <span className="text-sm font-semibold text-sage">{t.kicker}</span>
         <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#c6c7c4] font-['Vazirmatn','Inter',sans-serif] sm:text-3xl sm:font-extrabold sm:leading-normal sm:italic">{t.title}</h2>
       </div>
 
@@ -56,13 +56,13 @@ export default function DestinationCards({ limit }: DestinationCardsProps) {
                   <div className="flex items-start justify-between gap-1.5">
                     <div className="min-w-0">
                       <h3 className="truncate text-sm font-bold leading-5 text-white sm:text-base sm:leading-6">{c.title}</h3>
-                      <p className="mt-0.5 text-[10px] text-emerald-300/90 sm:text-xs">{c.location}</p>
+                      <p className="mt-0.5 text-[10px] text-sage/90 sm:text-xs">{c.location}</p>
                     </div>
                     <span className="shrink-0 rounded-full bg-white/8 px-1.5 py-0.5 text-[9px] text-white/75 sm:px-2.5 sm:py-1 sm:text-xs">{c.tag}</span>
                   </div>
                   <div className="mt-2 grid grid-cols-2 gap-1 text-[9px] text-white/70 sm:gap-1.5 sm:text-[10px]">
                     <div className="rounded-lg bg-white/5 px-1.5 py-1 sm:px-2 sm:py-1.5">{c.duration}</div>
-                    <div className="rounded-lg bg-white/5 px-1.5 py-1 font-semibold text-emerald-300 sm:px-2 sm:py-1.5">{c.price}</div>
+                    <div className="rounded-lg bg-white/5 px-1.5 py-1 font-semibold text-sage sm:px-2 sm:py-1.5">{c.price}</div>
                   </div>
                   <div className="mt-2 flex flex-wrap items-center gap-1 border-t border-white/10 pt-2 sm:gap-1.5">
                     <Stars value={Math.round(trip.rating)} />
@@ -70,9 +70,9 @@ export default function DestinationCards({ limit }: DestinationCardsProps) {
                   </div>
                   <div className="mt-1 flex h-4 items-center gap-1">
                     <Stars value={mine ?? 0} onPick={(n) => setRatings((r) => ({ ...r, [trip.id]: n }))} />
-                    {mine ? <span className="text-[9px] text-emerald-300">{mine}/5</span> : null}
+                    {mine ? <span className="text-[9px] text-sage">{mine}/5</span> : null}
                   </div>
-                  <Link to={`/trip/${trip.slug}`} className="mt-3 inline-flex w-full items-center justify-center rounded-full bg-white px-3 py-1.5 text-[11px] font-bold text-slate-950 transition hover:bg-emerald-300 sm:px-5 sm:py-2 sm:text-sm">
+                  <Link to={`/trip/${trip.slug}`} className="mt-3 inline-flex w-full items-center justify-center rounded-full bg-white px-3 py-1.5 text-[11px] font-bold text-slate-950 transition hover:bg-sage sm:px-5 sm:py-2 sm:text-sm">
                     {t.details}
                   </Link>
                 </div>
@@ -85,7 +85,7 @@ export default function DestinationCards({ limit }: DestinationCardsProps) {
             <p className="max-w-xl text-sm leading-6 text-white/70 sm:text-base">
               {lang === 'fa' ? 'discover more unforgettable travel experiences and explore all our destinations.' : 'Discover more unforgettable travel experiences and explore all our destinations.'}
             </p>
-            <Link to="/destinations" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-emerald-300">
+            <Link to="/destinations" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-sage">
               {t.viewAll}
               <span aria-hidden>→</span>
             </Link>

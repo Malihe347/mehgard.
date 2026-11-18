@@ -182,10 +182,10 @@ export default function TravelerReviews() {
         <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">گفت‌وگو و بازخورد مسافران درباره تورها و مقصدهای مختلف. این موارد نمونه‌های نمایشی هستند و به‌عنوان نظرات تأییدشده مشتریان واقعی نمایش داده نمی‌شوند.</p>
       </motion.div>
 
-      {notice && <div className="mb-6 rounded-2xl border border-emerald-400/25 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">{notice}</div>}
+      {notice && <div className="mb-6 rounded-2xl border border-sage/25 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">{notice}</div>}
 
       <div className="mb-8 flex flex-wrap items-center gap-3">
-        <button type="button" onClick={() => setShowForm((v) => !v)} className="inline-flex items-center justify-center rounded-full bg-white px-5 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-emerald-300">
+        <button type="button" onClick={() => setShowForm((v) => !v)} className="inline-flex items-center justify-center rounded-full bg-white px-5 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-sage">
           {showForm ? 'بستن فرم' : 'ثبت نظر شما'}
         </button>
         <span className="text-xs text-white/60">ثبت نظر در این نسخه به‌صورت محلی و نمایشی انجام می‌شود.</span>
@@ -197,11 +197,11 @@ export default function TravelerReviews() {
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             <label className="flex flex-col gap-1.5 text-sm text-white/80">
               نام و نام خانوادگی
-              <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-emerald-400/40" placeholder="مثلاً: نرگس احمدی" required />
+              <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-sage/40" placeholder="مثلاً: نرگس احمدی" required />
             </label>
             <label className="flex flex-col gap-1.5 text-sm text-white/80">
               مقصد یا تور
-              <input value={form.tour} onChange={(e) => setForm({ ...form, tour: e.target.value })} className="rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-emerald-400/40" placeholder="مثلاً: جنگل و مه مازندران" required />
+              <input value={form.tour} onChange={(e) => setForm({ ...form, tour: e.target.value })} className="rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-sage/40" placeholder="مثلاً: جنگل و مه مازندران" required />
             </label>
           </div>
           <div className="mt-4 flex flex-col gap-1.5 text-sm text-white/80">
@@ -210,10 +210,10 @@ export default function TravelerReviews() {
           </div>
           <label className="mt-4 flex flex-col gap-1.5 text-sm text-white/80">
             متن نظر
-            <textarea value={form.text} onChange={(e) => setForm({ ...form, text: e.target.value })} rows={4} className="rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-emerald-400/40" placeholder="تجربه خود را بنویسید..." required />
+            <textarea value={form.text} onChange={(e) => setForm({ ...form, text: e.target.value })} rows={4} className="rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-sage/40" placeholder="تجربه خود را بنویسید..." required />
           </label>
           <p className="mt-3 text-xs text-white/50">این یک فرم نمایشی است؛ اطلاعات ارسال‌شده به‌صورت دائمی ذخیره نمی‌شود.</p>
-          <button type="submit" className="mt-4 inline-flex items-center justify-center rounded-full bg-emerald-400 px-6 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-emerald-300">ارسال نظر (نمونه)</button>
+          <button type="submit" className="mt-4 inline-flex items-center justify-center rounded-full bg-sage px-6 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-sage">ارسال نظر (نمونه)</button>
         </motion.form>
       )}
 
@@ -226,7 +226,7 @@ export default function TravelerReviews() {
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div>
                     <h3 className="font-bold text-white">{r.name}</h3>
-                    <p className="mt-0.5 text-xs text-emerald-300/90">{r.tour}</p>
+                    <p className="mt-0.5 text-xs text-sage/90">{r.tour}</p>
                   </div>
                   <span className="text-xs text-white/50">{r.date}</span>
                 </div>
@@ -236,7 +236,7 @@ export default function TravelerReviews() {
             <p className="mt-4 text-sm leading-7 text-white/80">{r.text}</p>
 
             <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-white/10 pt-3">
-              <button type="button" onClick={() => toggleLike(r.id)} className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${r.liked ? 'border-emerald-400/40 bg-emerald-500/15 text-emerald-200' : 'border-white/15 bg-white/5 text-white/75 hover:bg-white/10 hover:text-white'}`}>
+              <button type="button" onClick={() => toggleLike(r.id)} className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${r.liked ? 'border-sage/40 bg-emerald-500/15 text-emerald-200' : 'border-white/15 bg-white/5 text-white/75 hover:bg-white/10 hover:text-white'}`}>
                 <span aria-hidden>{r.liked ? '♥' : '♡'}</span>
                 <span>پسندیدن</span>
                 <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[10px]">{r.likes}</span>
@@ -263,9 +263,9 @@ export default function TravelerReviews() {
 
             {replyOpen[r.id] && (
               <div className="mt-4">
-                <textarea value={replyDraft[r.id] || ''} onChange={(e) => setReplyDraft((d) => ({ ...d, [r.id]: e.target.value }))} rows={3} className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-sm text-white outline-none transition placeholder:text-white/35 focus:border-emerald-400/40" placeholder="پاسخ خود را بنویسید..." />
+                <textarea value={replyDraft[r.id] || ''} onChange={(e) => setReplyDraft((d) => ({ ...d, [r.id]: e.target.value }))} rows={3} className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2.5 text-sm text-white outline-none transition placeholder:text-white/35 focus:border-sage/40" placeholder="پاسخ خود را بنویسید..." />
                 <div className="mt-2 flex items-center gap-2">
-                  <button type="button" onClick={() => submitReply(r.id)} className="rounded-full bg-emerald-400 px-4 py-1.5 text-xs font-bold text-slate-950 transition hover:bg-emerald-300">ارسال پاسخ</button>
+                  <button type="button" onClick={() => submitReply(r.id)} className="rounded-full bg-sage px-4 py-1.5 text-xs font-bold text-slate-950 transition hover:bg-sage">ارسال پاسخ</button>
                   <span className="text-[11px] text-white/45"></span>
                 </div>
               </div>
