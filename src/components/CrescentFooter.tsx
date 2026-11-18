@@ -36,7 +36,7 @@ export default function CrescentFooter() {
     { to: '/contact', label: t.nav.contact },
   ]
   const labels = lang === 'fa'
-    ? { contact: 'تماس و اعتماد', trust: 'نماد اعتماد الکترونیکی', trustHint: 'در نسخه دمو نمایش داده نمی‌شود (نیازمند تأیید/لینک رسمی).', address: 'آدرس', addressHint: 'آدرس کامل کسب‌وکار ارائه نشده است.', phone: 'تلفن', email: 'ایمیل', whatsapp: 'واتساپ' }
+    ? { contact: 'تماس و پشتیبانی', trust: 'نماد اعتماد الکترونیکی', trustHint: '🚟', address: 'آدرس', addressHint: 'آدرس کامل کسب‌وکار ارائه نشده است.', phone: 'تلفن', email: 'ایمیل', whatsapp: 'واتساپ' }
     : { contact: 'Contact & Trust', trust: 'Electronic Trust Symbol (Enamad)', trustHint: 'Not displayed in demo version (requires official verification/link).', address: 'Address', addressHint: 'Full business address not provided.', phone: 'Phone', email: 'Email', whatsapp: 'WhatsApp' }
 
   return (

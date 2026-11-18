@@ -1,7 +1,7 @@
 ﻿import { useState } from 'react'
 import { useLang } from '../components/LanguageContext'
 
-type Form = { name: string; email: string; phone: string; subject: string; message: string }
+type Form = { name: string; phone: string; tour: string }
 type Errors = Partial<Record<keyof Form, string>>
 
 export default function Contact() {
@@ -10,6 +10,7 @@ export default function Contact() {
     lang === 'fa'
       ? {
           phone: 'شماره تماس',
+          tour: 'نام تور',
           subject: 'موضوع (اختیاری)',
           nameReq: 'لطفاً نام خود را وارد کنید.',
           emailReq: 'لطفاً ایمیل خود را وارد کنید.',
@@ -25,6 +26,7 @@ export default function Contact() {
         }
       : {
           phone: 'Phone number',
+          tour: 'Tour name',
           subject: 'Subject (optional)',
           nameReq: 'Please enter your name.',
           emailReq: 'Please enter your email address.',
@@ -39,7 +41,7 @@ export default function Contact() {
           note: 'This form runs in frontend demo mode and does not send real emails.',
         }
 
-  const [form, setForm] = useState<Form>({ name: '', email: '', phone: '', subject: '', message: '' })
+  const [form, setForm] = useState<Form>({ name: '', phone: '', tour: '' })
   const [errors, setErrors] = useState<Errors>({})
   const [loading, setLoading] = useState(false)
   const [success, setSuccess] = useState('')
@@ -48,11 +50,8 @@ export default function Contact() {
   const validate = (values: Form): Errors => {
     const e: Errors = {}
     if (!values.name.trim()) e.name = labels.nameReq
-    if (!values.email.trim()) e.email = labels.emailReq
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) e.email = labels.emailInvalid
     if (!values.phone.trim()) e.phone = labels.phoneReq
     else if (!/^\+?[0-9\s\-()]{7,20}$/.test(values.phone.trim())) e.phone = labels.phoneInvalid
-    if (!values.message.trim()) e.message = labels.messageReq
     return e
   }
 
@@ -80,17 +79,15 @@ export default function Contact() {
     await new Promise((r) => setTimeout(r, 800))
     const payload = {
       name: form.name.trim(),
-      email: form.email.trim(),
       phone: form.phone.trim(),
-      subject: form.subject.trim() || null,
-      message: form.message.trim(),
+      tour: form.tour.trim(),
       submittedAt: new Date().toISOString(),
       mode: 'frontend-demo',
     }
     console.log('Contact form demo submission:', payload)
     setLoading(false)
     setSuccess(labels.success)
-    setForm({ name: '', email: '', phone: '', subject: '', message: '' })
+    setForm({ name: '', phone: '', tour: '' })
     setErrors({})
   }
 
@@ -101,9 +98,43 @@ export default function Contact() {
 
   return (
     <main className="page-container pb-16 pt-40 sm:pt-44">
-      <span className="text-sm font-semibold text-[#c6c7c4]">{t.contactPage.kicker}</span>
-      <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl">{t.contactPage.title}</h1>
-      <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">{t.contactPage.desc}</p>
+      <span className="text-sm font-semibold text-[#c6c7c4]">{lang === 'fa' ? 'خدمات پشتیبانی' : 'Support Services'}</span>
+      <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl">{lang === 'fa' ? 'خدمات پشتیبانی' : 'Support Services'}</h1>
+      <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">{lang === 'fa' ? 'برای دریافت خدمات پشتیبانی و پیگیری درخواست کنسلی، لطفاً فرم زیر را تکمیل کنید. همچنین پیش از رزرو سفر، حتماً اطلاعات و قوانین درج‌شده در این صفحه را مطالعه کنید.' : 'To receive support and follow up on a cancellation request, please complete the form below. Before booking a trip, be sure to read the information and rules listed on this page.'}</p>
+      <div className="mt-8 grid max-w-4xl gap-4 sm:grid-cols-2">
+        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+          <h2 className="text-lg font-bold">{lang === 'fa' ? 'سیاست لغو سفر' : 'Cancellation Policy'}</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
+            <li>{lang === 'fa' ? 'پرداخت کامل مبلغ سفر در زمان رزرو الزامی است.' : 'The full trip amount must be paid at the time of booking.'}</li>
+            <li>{lang === 'fa' ? 'در صورت لغو یک هفته قبل از سفر، مبلغ بیعانه کسر و باقی مبلغ بازگردانده می‌شود.' : 'If cancelled one week before the trip, the deposit is deducted and the remaining balance is refunded.'}</li>
+            <li>{lang === 'fa' ? 'در صورت لغو یک روز قبل از سفر، مبلغ سفر بازگردانده نمی‌شود.' : 'If cancelled one day before the trip, the trip payment is non-refundable.'} <button className='text-red-700 text-2xl'>x</button></li>
+          </ul>
+        </div>
+        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+          <h2 className="text-lg font-bold">{lang === 'fa' ? 'قوانین و تجهیزات سفر' : 'Rules & Required Equipment'}</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
+            <li>{lang === 'fa' ? 'همراه داشتن کارت شناسایی معتبر.' : 'Valid ID card required.'}</li>
+            <li>{lang === 'fa' ? 'کفش راحت و لباس مناسب فصل.' : 'Comfortable shoes and season-appropriate clothing.'}</li>
+            <li>{lang === 'fa' ? 'رعایت زمان‌بندی و دستورالعمل‌های راهنما.' : 'Follow the schedule and guide instructions.'}</li>
+          </ul>
+        </div>
+        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+          <h2 className="text-lg font-bold">{lang === 'fa' ? 'تماس و پشتیبانی' : 'Contact & Customer Support'}</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
+            <li>{lang === 'fa' ? 'تلفن: ۰۲۱-۱۲۳۴۵۶۷۸' : 'Phone: 021-12345678'}</li>
+            <li>{lang === 'fa' ? 'ایمیل: support@mehgard.example' : 'Email: support@mehgard.example'}</li>
+            <li>{lang === 'fa' ? 'ساعات پاسخگویی: ۹ تا ۱۸' : 'Support hours: 9:00–18:00'}</li>
+          </ul>
+        </div>
+        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+          <h2 className="text-lg font-bold">{lang === 'fa' ? 'سیاست بازگشت وجه' : 'Refund Policy & Procedure'}</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
+            <li>{lang === 'fa' ? 'درخواست بازگشت وجه را به پشتیبانی ارسال کنید.' : 'Submit refund requests to customer support.'}</li>
+            <li>{lang === 'fa' ? 'پس از بررسی، مبلغ به حساب اولیه بازگردانده می‌شود.' : 'After review, the amount is returned to the original payment account.'}</li>
+            <li>{lang === 'fa' ? 'زمان پردازش بازگشت وجه تا ۷ روز کاری است.' : 'Refund processing takes up to 7 business days.'}</li>
+          </ul>
+        </div>
+      </div>
       <form className="mt-8 max-w-2xl rounded-[2rem] border border-white/10 bg-[var(--card-bg)] p-6 text-white sm:p-8" onSubmit={onSubmit} noValidate>
         {success && (
           <div className="mb-5 rounded-xl border border-sage/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-100">
@@ -118,7 +149,7 @@ export default function Contact() {
         <p className="mb-5 text-xs text-white/55">{labels.note}</p>
 
         <label className="block text-sm">
-          {t.contactPage.name}
+          {lang === 'fa' ? 'نام و نام خانوادگی' : 'Full Name'}
           <input
             value={form.name}
             onChange={(e) => setField('name', e.target.value)}
@@ -127,19 +158,6 @@ export default function Contact() {
             aria-describedby={errors.name ? 'err-name' : undefined}
           />
           {errors.name && <span id="err-name" className="mt-1 block text-xs text-red-300">{errors.name}</span>}
-        </label>
-
-        <label className="mt-4 block text-sm">
-          {t.contactPage.email}
-          <input
-            type="email"
-            value={form.email}
-            onChange={(e) => setField('email', e.target.value)}
-            className={fieldClass('email')}
-            aria-invalid={!!errors.email}
-            aria-describedby={errors.email ? 'err-email' : undefined}
-          />
-          {errors.email && <span id="err-email" className="mt-1 block text-xs text-red-300">{errors.email}</span>}
         </label>
 
         <label className="mt-4 block text-sm">
@@ -156,25 +174,12 @@ export default function Contact() {
         </label>
 
         <label className="mt-4 block text-sm">
-          {labels.subject}
+          {labels.tour}
           <input
-            value={form.subject}
-            onChange={(e) => setField('subject', e.target.value)}
-            className="mt-2 w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-white outline-none transition focus:border-sage/40"
+            value={form.tour}
+            onChange={(e) => setField('tour', e.target.value)}
+            className={fieldClass('tour')}
           />
-        </label>
-
-        <label className="mt-4 block text-sm">
-          {t.contactPage.message}
-          <textarea
-            rows={5}
-            value={form.message}
-            onChange={(e) => setField('message', e.target.value)}
-            className={fieldClass('message')}
-            aria-invalid={!!errors.message}
-            aria-describedby={errors.message ? 'err-message' : undefined}
-          />
-          {errors.message && <span id="err-message" className="mt-1 block text-xs text-red-300">{errors.message}</span>}
         </label>
 
         <button

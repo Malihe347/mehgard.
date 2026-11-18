@@ -1,4 +1,5 @@
 import DestinationCards from '../components/DestinationCards'
+import PhotographerService from '../components/PhotographerService'
 import { INTERNATIONAL_TRIPS } from '../data/trips'
 import { useLang } from '../components/LanguageContext'
 import { useNavigate } from 'react-router-dom'
@@ -19,6 +20,7 @@ export default function InternationalTours() {
         <span aria-hidden className="transition-colors group-hover:text-red-500 group-active:text-red-500">×</span>
       </button>
       <DestinationCards trips={INTERNATIONAL_TRIPS} />
+      <PhotographerService />
     </main>
   )
 }

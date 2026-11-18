@@ -55,3 +55,19 @@ body {
     aspect-ratio: 1 / 1 !important;
   }
 }
+
+@keyframes lastminute-marquee {
+  from { transform: translateX(-10%); }
+  to { transform: translateX(110%); }
+}
+@keyframes lastminute-glow {
+  0%, 100% { text-shadow: 0 0 8px rgba(255,255,255,.85), 0 0 22px rgba(255,215,0,.9); }
+  50% { text-shadow: 0 0 14px rgba(255,255,255,1), 0 0 34px rgba(255,105,180,.9); }
+}
+@keyframes lastminute-bob {
+  0%, 100% { transform: translateY(0) rotate(-6deg); }
+  50% { transform: translateY(-8px) rotate(6deg); }
+}
+.lastminute-marquee { animation: lastminute-marquee 9s linear infinite; }
+.lastminute-glow { animation: lastminute-glow 2.4s ease-in-out infinite; }
+.lastminute-bob { animation: lastminute-bob 1.8s ease-in-out infinite; }

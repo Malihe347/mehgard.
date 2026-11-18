@@ -3,7 +3,7 @@ export type Lang = 'fa' | 'en'
 export const copy = {
   fa: {
     dir: 'rtl' as const,
-    brand: 'تورگاید',
+    brand: 'مه گرد',
     nav: {
       home: 'خانه',
       destinations: 'مقاصد',
@@ -28,19 +28,19 @@ categories: [
     ],
     about: {
       kicker: 'درباره ما',
-      title: 'داستان تیم تورگاید',
+      title: 'داستان تیم مه گرد',
       image: '/img/operator01.jpg',
       imageAlt: 'راهنمای سفر در طبیعت',
       paragraphs: [
-        'تورگاید از عشق به طبیعت و سفرهای مسئولانه شکل گرفت؛ جایی که هر مسیر قرار بود بیش از یک جابه‌جایی، به تجربه‌ای معنادار برای مسافران تبدیل شود.',
+        'مه گرد از عشق به طبیعت و سفرهای مسئولانه شکل گرفت؛ جایی که هر مسیر قرار بود بیش از یک جابه‌جایی، به تجربه‌ای معنادار برای مسافران تبدیل شود.',
         'با انگیزه‌ای که از کشف مقاصد بکر، فرهنگ محلی و زیبایی‌های ایران می‌آید، برنامه‌های سفر را با دقت، احترام به محیط‌زیست و توجه به جزئیات طراحی می‌کنیم.',
         'تیم ما تورها را از انتخاب مقصد و اقامت تا زمان‌بندی، هماهنگی محلی و همراهی در سفر مدیریت می‌کند تا مسافران با آرامش، امنیت و آگاهی بیشتری سفر کنند.',
         'هدف ما کمک به مسافران است تا هر مقصد را عمیق‌تر بشناسند، با مردم و طبیعت ارتباطی اصیل برقرار کنند و خاطره‌هایی ماندگار بسازند.',
       ],
     },
     photographer: {
-      kicker: 'خدمات ویژه',
-      title: 'لمسی ویژه در هر سفر',
+      kicker: 'آفر ویژه',
+      title: 'امتیاز ویژه مخصوص تورهای خارجی',
       image: '/img/photographer01.jpg',
       imageAlt: 'عکاس حرفه‌ای تور در طبیعت',
       text: 'یکی از مزیت‌های ویژه تیم ما همراهی یک عکاس حرفه‌ای در تورهای گروهی است؛ کسی که لحظه‌های ماندگار و قاب‌های زیبای شما را در طول سفر ثبت می‌کند تا خاطره‌هایتان ماندگارتر شوند.',
@@ -59,7 +59,7 @@ categories: [
     },
     contactPage: {
       kicker: 'تماس',
-      title: 'با تورگاید در ارتباط باشید',
+      title: 'با مه گرد در ارتباط باشید',
       desc: 'برای برنامه‌ریزی سفر و رزرو، پیام خود را ارسال کنید.',
       name: 'نام',
       email: 'ایمیل',
@@ -76,7 +76,7 @@ categories: [
   },
   en: {
     dir: 'ltr' as const,
-    brand: 'TourGuide',
+    brand: 'Mehgard',
     nav: {
       home: 'Home',
       destinations: 'Destinations',
@@ -102,19 +102,19 @@ categories: [
     ],
     about: {
       kicker: 'About Us',
-      title: 'The story behind TourGuide',
+      title: 'The story behind Mehgard',
       image: '/img/operator01.jpg',
       imageAlt: 'Travel guide in nature',
       paragraphs: [
-        'TourGuide began with a love for nature and responsible travel, where every route was meant to become a meaningful experience rather than just a trip.',
+        'Mehgard began with a love for nature and responsible travel, where every route was meant to become a meaningful experience rather than just a trip.',
         'Inspired by untouched destinations, local culture, and the beauty of Iran, we design journeys with care, environmental respect, and attention to detail.',
         'Our team manages tours from destination and accommodation planning to timing, local coordination, and on-trip support so travelers can explore with ease and confidence.',
         'We help travelers discover each place more deeply, connect authentically with people and nature, and return home with lasting memories.',
       ],
     },
     photographer: {
-      kicker: 'Special Service',
-      title: 'A Special Touch to Every Journey',
+      kicker: 'Special Offer',
+      title: 'Exclusive Perk for International Tours',
       image: '/img/photographer01.jpg',
       imageAlt: 'Professional tour photographer in nature',
       text: 'One of our team’s special advantages is having a dedicated professional photographer who accompanies group tours to capture memorable moments and beautiful photos of our guests throughout the journey.',
@@ -133,7 +133,7 @@ categories: [
     },
     contactPage: {
       kicker: 'Contact',
-      title: 'Get in touch with TourGuide',
+      title: 'Get in touch with Mehgard',
       desc: 'Send us your travel plans and booking questions.',
       name: 'Name',
       email: 'Email',

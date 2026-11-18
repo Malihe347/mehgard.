@@ -166,6 +166,7 @@ export default function TripDetails() {
               </div>
             )}
             <button type="button" onClick={handleDemoBook} disabled={processing} className="mt-6 w-full rounded-full bg-sage px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-sage disabled:cursor-not-allowed disabled:opacity-60">{processing ? ui.processing : ui.book}</button>
+            <button type="button" className="mt-3 w-full rounded-full border border-white/20 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20">🎁کد تخفیف</button>
           </div>
         </aside>
       </div>

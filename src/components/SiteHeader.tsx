@@ -7,12 +7,12 @@ export default function SiteHeader() {
   const { lang, setLang, t } = useLang()
   const [open, setOpen] = useState(false)
 const links = [
-    { to: '/contact', label: t.nav.contact },
     { to: '/destinations', label: t.nav.destinations },
     { to: '/accommodations', label: t.nav.stays },
     { to: '/about', label: t.nav.about },
-    { to: '/reviews', label: 'Traveler Reviews' },
-    { to: '/', label: t.nav.home },
+    { to: '/contact', label: lang === 'fa' ? 'پشتیبانی' : 'Support' },
+    { to: '/reviews', label: lang === 'fa' ? 'نظرات مسافران' : "People's Reviews" },
+     { to: '/', label: t.nav.home },
   ]
   return (
     <motion.header initial={{ y: -24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.6 }} className="absolute inset-x-0 top-0 z-40">
@@ -22,7 +22,7 @@ const links = [
             <span className="text-lg leading-none">{open ? '✕' : '☰'}</span>
           </button>
           <Link to="/" className="md:hidden text-sm font-semibold text-white">
-            Tourguide
+            Mehgard
           </Link>
         </div>
         <nav className="hidden items-center gap-1 rounded-full border border-white/20 bg-white/12 p-1 shadow-lg shadow-black/10 backdrop-blur-xl md:flex">
@@ -31,7 +31,7 @@ const links = [
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <Link to="/" className="hidden md:inline-flex text-sm font-semibold text-white">Tourguide</Link>
+          <Link to="/" className="hidden md:inline-flex text-sm font-semibold text-white">Mehgard</Link>
           <div className="flex rounded-full border border-white/20 bg-slate-950/35 p-0.5 backdrop-blur-md">
             {(['fa', 'en'] as const).map((l) => (
               <button key={l} type="button" onClick={() => setLang(l)} className={`rounded-full px-2.5 py-1 text-xs font-semibold transition ${lang === l ? 'bg-white text-slate-950' : 'text-white/85 hover:text-white'}`}>{l.toUpperCase()}</button>

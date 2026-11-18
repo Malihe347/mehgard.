@@ -3,7 +3,7 @@ import { useLang } from './LanguageContext'
 
 const items = [
   { image: '/img/camp01.jpg', fa: { title: 'کمپینگ در جنگل', text: 'اقامت کمپ با تجهیزات کامل در دل جنگل هیرکانی.' }, en: { title: 'Forest Camping', text: 'Full-equipped camp stay deep in the Hyrcanian forest.' } },
-  { image: '/img/camp02.jpg', fa: { title: ';کمپ های تابستانی', text: 'طلوع صبح درجنگل.' }, en: { title: 'Summer camping', text: 'A calm camp by the river also sightseeing and a walk in the woods .' } },
+  { image: '/img/camp02.jpg', fa: { title: 'کمپ های تابستانی', text: 'طلوع صبح درجنگل.' }, en: { title: 'Summer camping', text: 'A calm camp by the river also sightseeing and a walk in the woods .' } },
    { image: '/img/camp03.jpg', fa: { title: 'کمپ های پاییزی', text: 'حس پاییز در دل جنگل به همراه پذیرایی' }, en: { title: 'Fall camping', text: 'A calm camp by the river and autumn vibes.' } },
 ]
 
@@ -28,6 +28,11 @@ export default function CampingSection() {
           </motion.div>
         ))}
       </div>
+      <p className="mt-8 max-w-3xl text-sm leading-7 text-white/70">
+        {lang === 'fa'
+          ? 'برنامه‌های کمپینگ به‌صورت فصلی برگزار می‌شوند. با شروع هر فصل و اعلام زمان برگزاری کمپ‌های جدید، اطلاعات و امکان ثبت‌نام از طریق همین صفحه در دسترس شما قرار خواهد گرفت.'
+          : 'Camping programs are held seasonally. As each season begins and new camp dates are announced, details and registration will be available on this page.'}
+      </p>
     </section>
   )
 }

@@ -28,7 +28,7 @@ const initialReviews: Review[] = [
     text: 'صبح‌هایی که مه روی دامنه‌ها می‌نشست واقعاً فراموش‌نشدنی بود. اقامتگاه دنج و تمیز بود و راهنمای محلی مسیرهای پیاده‌روی خوبی پیشنهاد کرد. فقط کاش زمان بازدید از بازارچه محلی کمی بیشتر بود.',
     likes: 12,
     liked: false,
-    replies: [{ id: 'rp1', name: 'پشتیبانی تورگاید', text: 'مریم عزیز، خوشحالیم که تجربه خوبی داشتید. پیشنهاد شما درباره زمان بازارچه را برای برنامه‌های بعدی در نظر می‌گیریم.', date: '۱۴۰۵/۰۲/۱۹' }],
+    replies: [{ id: 'rp1', name: 'پشتیبانی مه گرد', text: 'مریم عزیز، خوشحالیم که تجربه خوبی داشتید. پیشنهاد شما درباره زمان بازارچه را برای برنامه‌های بعدی در نظر می‌گیریم.', date: '۱۴۰۵/۰۲/۱۹' }],
   },
   {
     id: 'r2',
@@ -178,7 +178,7 @@ export default function TravelerReviews() {
     <section className="page-container pb-16 pt-24 sm:pt-28">
       <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-8">
         <span className="text-sm font-semibold text-white/80">نظرات مسافران</span>
-        <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl font-[var(--font-heading)] italic">تجربه‌های سفر همراه تورگاید</h1>
+        <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl font-[var(--font-heading)] italic">تجربه‌های سفر همراه مه گرد</h1>
         <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">گفت‌وگو و بازخورد مسافران درباره تورها و مقصدهای مختلف. این موارد نمونه‌های نمایشی هستند و به‌عنوان نظرات تأییدشده مشتریان واقعی نمایش داده نمی‌شوند.</p>
       </motion.div>
 
