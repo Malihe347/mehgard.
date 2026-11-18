@@ -1,3 +1,5 @@
+import DestinationCards from '../components/DestinationCards'
+import { INTERNATIONAL_TRIPS } from '../data/trips'
 import { useLang } from '../components/LanguageContext'
 
 export default function InternationalTours() {
@@ -11,6 +13,7 @@ export default function InternationalTours() {
       <span className="text-sm font-semibold text-[#c6c7c4]">{labels.kicker}</span>
       <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl font-[var(--font-heading)] italic">{labels.title}</h1>
       <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4]">{labels.desc}</p>
+      <DestinationCards trips={INTERNATIONAL_TRIPS} />
     </main>
   )
 }

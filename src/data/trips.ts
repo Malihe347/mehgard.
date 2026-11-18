@@ -110,7 +110,28 @@ export const FEATURED_TRIPS: Trip[] = [
   },
 ]
 
+
+
+export const INTERNATIONAL_TRIPS: Trip[] = [
+  {
+    id: 'int-1', slug: 'turkey-discovery', rating: 4.9, reviewsCount: 24, imageUrl: '/img/turkey01.jpg',
+    gallery: ['/img/turkey01.jpg'], numericPrice: 8900000, maxGuests: 8, bedrooms: 2,
+    i18n: {
+      fa: { title: 'کشف ترکیه', location: 'ترکیه', duration: '۵ روز / ۴ شب', price: '۸٬۹۰۰٬۰۰۰ تومان', short: 'سفر به استانبول و جاذبه‌های ترکیه.', description: 'تجربه فرهنگ، تاریخ و طبیعت ترکیه با برنامه‌ریزی کامل.', highlights: ['استانبول', 'فرهنگ'], dates: base.dates.fa, departure: base.departure.fa, returnTime: base.returnTime.fa, amenities: base.amenities.fa, included: base.included.fa, itinerary: [{ day: 'روز ۱', text: 'ورود.' }, { day: 'روز ۲', text: 'گشت شهری.' }], requirements: base.requirements.fa, booking: base.booking.fa, tag: 'بین‌المللی' },
+      en: { title: 'Turkey Discovery', location: 'Turkey', duration: '5 Days / 4 Nights', price: '8,900,000 Toman', short: 'Journey through Istanbul and Turkey highlights.', description: 'Experience culture, history, and nature in Turkey with full planning.', highlights: ['Istanbul', 'Culture'], dates: base.dates.en, departure: base.departure.en, returnTime: base.returnTime.en, amenities: base.amenities.en, included: base.included.en, itinerary: [{ day: 'Day 1', text: 'Arrival.' }, { day: 'Day 2', text: 'City tour.' }], requirements: base.requirements.en, booking: base.booking.en, tag: 'International' },
+    },
+  },
+  {
+    id: 'int-2', slug: 'maldives-escape', rating: 4.95, reviewsCount: 40, imageUrl: '/img/maldives01.jpg',
+    gallery: ['/img/maldives01.jpg', '/img/maldives02.jpg'], numericPrice: 15900000, maxGuests: 4, bedrooms: 1,
+    i18n: {
+      fa: { title: 'فرار به مالدیو', location: 'مالدیو', duration: '۶ روز / ۵ شب', price: '۱۵٬۹۰۰٬۰۰۰ تومان', short: 'جزایر مرجانی و آب‌های فیروزه‌ای.', description: 'اقامت رویایی در ویلاهای روی آب و تفریحات دریایی.', highlights: ['ویلای روی آب', 'غواصی'], dates: base.dates.fa, departure: base.departure.fa, returnTime: base.returnTime.fa, amenities: base.amenities.fa, included: base.included.fa, itinerary: [{ day: 'روز ۱', text: 'ورود.' }, { day: 'روز ۲', text: 'استراحت.' }], requirements: base.requirements.fa, booking: base.booking.fa, tag: 'لوکس' },
+      en: { title: 'Maldives Escape', location: 'Maldives', duration: '6 Days / 5 Nights', price: '15,900,000 Toman', short: 'Coral islands and turquoise waters.', description: 'Dream stay in overwater villas with marine activities.', highlights: ['Overwater villa', 'Diving'], dates: base.dates.en, departure: base.departure.en, returnTime: base.returnTime.en, amenities: base.amenities.en, included: base.included.en, itinerary: [{ day: 'Day 1', text: 'Arrival.' }, { day: 'Day 2', text: 'Relax.' }], requirements: base.requirements.en, booking: base.booking.en, tag: 'Luxury' },
+    },
+  },
+]
+
 export const trips = FEATURED_TRIPS
 export function getTripBySlug(slug?: string) {
-  return FEATURED_TRIPS.find((t) => t.slug === slug || t.id === slug)
+  return [...FEATURED_TRIPS, ...INTERNATIONAL_TRIPS].find((t) => t.slug === slug || t.id === slug)
 }

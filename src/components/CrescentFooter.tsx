@@ -40,7 +40,7 @@ export default function CrescentFooter() {
     : { contact: 'Contact & Trust', trust: 'Electronic Trust Symbol (Enamad)', trustHint: 'Not displayed in demo version (requires official verification/link).', address: 'Address', addressHint: 'Full business address not provided.', phone: 'Phone', email: 'Email', whatsapp: 'WhatsApp' }
 
   return (
-    <footer className="relative mt-4 overflow-hidden bg-[var(--card-bg)] pt-12 sm:mt-8 sm:pt-16 sm:pt-20">
+    <footer className="relative mt-4 overflow-hidden bg-[var(--card-bg)] pt-12 sm:mt-8 rounded-xl sm:pt-16 sm:pt-20">
       <div className="pointer-events-none absolute -top-8 left-1/2 h-16 w-[120%] -translate-x-1/2 rounded-[100%] border-t border-white/10 bg-[var(--page-bg)] sm:-top-14 sm:h-28" aria-hidden />
       <div className="page-container relative pb-4 sm:pb-6 sm:pb-10">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[1.15fr_.85fr] sm:gap-6 lg:gap-8">

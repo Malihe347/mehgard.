@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { trips } from '../data/trips'
+import { trips as allTrips } from '../data/trips'
+import type { Trip } from '../data/trips'
 import { useLang } from './LanguageContext'
 
 function Stars({ value, onPick }: { value: number; onPick?: (n: number) => void }) {
@@ -16,16 +17,18 @@ function Stars({ value, onPick }: { value: number; onPick?: (n: number) => void 
 
 interface DestinationCardsProps {
   limit?: number
+  trips?: Trip[]
 }
 
-export default function DestinationCards({ limit }: DestinationCardsProps) {
+export default function DestinationCards({ limit, trips }: DestinationCardsProps) {
   const { lang } = useLang()
   const [ratings, setRatings] = useState<Record<string, number>>({})
   const t = lang === 'fa'
     ? { kicker: 'کارت‌های سفر', title: 'مقصدهای آماده رزرو', details: 'نمایش جزئیات', reviews: 'نظر', prev: 'قبلی', next: 'بعدی', viewAll: 'نمایش همه تورها' }
     : { kicker: 'Travel Cards', title: 'Ready-to-book destinations', details: 'View Details', reviews: 'reviews', prev: 'Previous', next: 'Next', viewAll: 'View All Tours' }
 
-  const visible = limit ? trips.slice(0, limit) : trips
+  const list = trips ?? allTrips
+  const visible = limit ? list.slice(0, limit) : list
 
   return (
     <section id="destinations" className="py-16">
@@ -80,7 +83,7 @@ export default function DestinationCards({ limit }: DestinationCardsProps) {
             )
           })}
         </div>
-        {limit && limit < trips.length && (
+        {limit && limit < list.length && (
           <div className="page-container mt-8 flex flex-col items-center gap-4 text-center">
             <p className="max-w-xl text-sm leading-6 text-white/70 sm:text-base">
               {lang === 'fa' ? 'discover more unforgettable travel experiences and explore all our destinations.' : 'Discover more unforgettable travel experiences and explore all our destinations.'}

@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  --color-card: #637545;
+  --color-bg-main: #455230;
   --color-green: #637545;
   --color-green-dark: #455230;
   --color-green-soft: #9BA685;
@@ -11,21 +13,14 @@
   color-scheme: dark;
   --page-gutter: clamp(1rem, 3vw, 2.5rem);
   --page-bg: #fbfdf818;
-  --card-bg: #455230;
+  --card-bg: #637545;
   --font-heading: 'Playfair Display', 'Lora', Georgia, serif;
   --font-body: 'Inter', system-ui, "Segoe UI", Roboto, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-    url('/img/back01.jpg'),
-    url('/img/back02.jpg');
-  background-size: cover, cover, cover;
-  background-position: center, center, center;
-  background-repeat: no-repeat, no-repeat, no-repeat;
-  background-attachment: fixed;
+  background: #455230;
 }
 
 body {
