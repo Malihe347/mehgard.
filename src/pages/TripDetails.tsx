@@ -1,6 +1,6 @@
 ﻿import { useMemo, useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
-import { getTripBySlug } from '../data/trips'
+import { getTripBySlug, INTERNATIONAL_TRIPS } from '../data/trips'
 import { useLang } from '../components/LanguageContext'
 
 export default function TripDetails() {
@@ -8,6 +8,7 @@ export default function TripDetails() {
   const navigate = useNavigate()
   const { lang } = useLang()
   const trip = useMemo(() => getTripBySlug(slug), [slug])
+  const isInternational = !!trip && INTERNATIONAL_TRIPS.some((t) => t.slug === trip.slug)
   const [demoNotice, setDemoNotice] = useState('')
   const [processing, setProcessing] = useState(false)
   const ui = lang === 'fa'
@@ -52,7 +53,7 @@ export default function TripDetails() {
     return (
       <div className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-6 text-white">
         <h2 className="text-2xl font-bold">{ui.notFound}</h2>
-        <button type="button" onClick={() => navigate('/', { state: { scrollTo: 'destinations' } })} className="rounded-full bg-sage px-5 py-2.5 text-sm font-semibold text-slate-950">{lang === 'fa' ? 'بازگشت به مقصدها' : 'Back to destinations'}</button>
+        <button type="button" onClick={() => isInternational ? navigate('/international') : navigate('/', { state: { scrollTo: 'destinations' } })} className="rounded-full bg-sage px-5 py-2.5 text-sm font-semibold text-slate-950">{lang === 'fa' ? 'بازگشت به مقصدها' : 'Back to destinations'}</button>
       </div>
     )
   }
@@ -92,7 +93,7 @@ export default function TripDetails() {
         <button
           type="button"
           aria-label={lang === 'fa' ? 'بستن' : 'Close'}
-          onClick={() => navigate('/', { state: { scrollTo: 'destinations' } })}
+          onClick={() => isInternational ? navigate('/international') : navigate('/', { state: { scrollTo: 'destinations' } })}
           className="group inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-black/35 text-lg leading-none text-white backdrop-blur transition hover:bg-black/50 ltr:mr-auto rtl:ml-auto"
         >
           <span aria-hidden className="transition-colors group-hover:text-red-500 group-active:text-red-500">×</span>

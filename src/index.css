@@ -50,6 +50,8 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
+@media (min-width: 768px) and (max-width: 768px) {
+  .aspect-square {
+    aspect-ratio: 1 / 1 !important;
+  }
 }
