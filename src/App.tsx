@@ -11,6 +11,8 @@ import Contact from './pages/Contact'
 import Reviews from './pages/Reviews'
 import InternationalTours from './pages/InternationalTours'
 import LastMinuteTours from './pages/LastMinuteTours'
+import SearchResults from './pages/SearchResults'
+import NotFound from './pages/NotFound'
 import { LanguageProvider } from './components/LanguageContext'
 
 export default function App() {
@@ -30,6 +32,8 @@ export default function App() {
             <Route path="/reviews" element={<Reviews />} />
             <Route path="/international" element={<InternationalTours />} />
             <Route path="/last-minute" element={<LastMinuteTours />} />
+            <Route path="/search" element={<SearchResults />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
           <CrescentFooter />
         </div>
