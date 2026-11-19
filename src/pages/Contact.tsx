@@ -102,36 +102,40 @@ export default function Contact() {
       <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl">{lang === 'fa' ? 'خدمات پشتیبانی' : 'Support Services'}</h1>
       <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4] ">{lang === 'fa' ? 'برای دریافت خدمات پشتیبانی و پیگیری درخواست کنسلی، لطفاً فرم زیر را تکمیل کنید. همچنین پیش از رزرو سفر، حتماً اطلاعات و قوانین درج‌شده در این صفحه را مطالعه کنید.' : 'To receive support and follow up on a cancellation request, please complete the form below. Before booking a trip, be sure to read the information and rules listed on this page.'}</p>
       <div className="mt-8 grid max-w-4xl gap-4 sm:grid-cols-2">
-        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
-          <h2 className="text-lg font-bold">{lang === 'fa' ? 'سیاست لغو سفر' : 'Cancellation Policy'}</h2>
-          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
-            <li>{lang === 'fa' ? 'پرداخت کامل مبلغ سفر در زمان رزرو الزامی است.' : 'The full trip amount must be paid at the time of booking.'}</li>
-            <li>{lang === 'fa' ? 'در صورت لغو یک هفته قبل از سفر، مبلغ بیعانه کسر و باقی مبلغ بازگردانده می‌شود.' : 'If cancelled one week before the trip, the deposit is deducted and the remaining balance is refunded.'}</li>
-            <li>{lang === 'fa' ? 'در صورت لغو یک روز قبل از سفر، مبلغ سفر بازگردانده نمی‌شود.' : 'If cancelled one day before the trip, the trip payment is non-refundable.'} <button className='text-red-700 text-2xl'>x</button></li>
-          </ul>
-        </div>
-        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+<div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
           <h2 className="text-lg font-bold">{lang === 'fa' ? 'قوانین و تجهیزات سفر' : 'Rules & Required Equipment'}</h2>
           <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
             <li>{lang === 'fa' ? 'همراه داشتن کارت شناسایی معتبر.' : 'Valid ID card required.'}</li>
-            <li>{lang === 'fa' ? 'کفش راحت و لباس مناسب فصل.' : 'Comfortable shoes and season-appropriate clothing.'}</li>
+            <li>{lang === 'fa' ? 'پرداخت کامل مبلغ سفر در زمان رزرو الزامی است.' : 'Comfortable shoes and season-appropriate clothing.'}</li>
             <li>{lang === 'fa' ? 'رعایت زمان‌بندی و دستورالعمل‌های راهنما.' : 'Follow the schedule and guide instructions.'}</li>
+             <li>{lang === 'fa' ? 'کفش راحت و لباس مناسب فصل.' : 'Comfortable shoes and season-appropriate clothing.'}</li>
           </ul>
         </div>
-        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+
+<div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+          <h2 className="text-lg font-bold">{lang === 'fa' ? 'قوانین لغو سفر' : 'Cancellation Policy'}</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
+            <li>{lang === 'fa' ? '' : 'The full trip amount must be paid at the time of booking.'}</li>
+            <li>{lang === 'fa' ? 'در صورت لغو یک هفته قبل از سفر،20% از مبلغ کل کسر میگردد و مابقی عودت داده میشود.' : 'If cancelled one week before the trip, the deposit is deducted and the remaining balance is refunded.'}</li>
+            <li>{lang === 'fa' ? 'در صورت لغو یک روز قبل از سفر، مبلغ سفر بازگردانده نمی‌شود.' : 'If cancelled one day before the trip, the trip payment is non-refundable.'} <button className='text-red-700 text-2xl'>x</button></li>
+          </ul>
+        </div>
+
+<div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
+          <h2 className="text-lg font-bold">{lang === 'fa' ? 'قوانین بازگشت وجه' : 'Refund Policy & Procedure'}</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
+            <li>{lang === 'fa' ? 'درخواست بازگشت وجه را به پشتیبانی ارسال کنید.' : 'Submit refund requests to customer support.'}</li>
+            <li>{lang === 'fa' ? 'پس از بررسی، مبلغ به حساب اولیه بازگردانده می‌شود.' : 'After review, the amount is returned to the original payment account.'}</li>
+            <li>{lang === 'fa' ? 'زمان پردازش بازگشت وجه تا ۷ روز کاری است.' : 'Refund processing takes up to 7 business days.'}</li>
+          </ul>
+        </div>
+
+<div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
           <h2 className="text-lg font-bold">{lang === 'fa' ? 'تماس و پشتیبانی' : 'Contact & Customer Support'}</h2>
           <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
             <li>{lang === 'fa' ? 'تلفن: ۰۲۱-۱۲۳۴۵۶۷۸' : 'Phone: 021-12345678'}</li>
             <li>{lang === 'fa' ? 'ایمیل: support@mehgard.example' : 'Email: support@mehgard.example'}</li>
             <li>{lang === 'fa' ? 'ساعات پاسخگویی: ۹ تا ۱۸' : 'Support hours: 9:00–18:00'}</li>
-          </ul>
-        </div>
-        <div className="rounded-[1.5rem] border border-white/10 bg-[var(--card-bg)] p-5 text-white">
-          <h2 className="text-lg font-bold">{lang === 'fa' ? 'سیاست بازگشت وجه' : 'Refund Policy & Procedure'}</h2>
-          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/75">
-            <li>{lang === 'fa' ? 'درخواست بازگشت وجه را به پشتیبانی ارسال کنید.' : 'Submit refund requests to customer support.'}</li>
-            <li>{lang === 'fa' ? 'پس از بررسی، مبلغ به حساب اولیه بازگردانده می‌شود.' : 'After review, the amount is returned to the original payment account.'}</li>
-            <li>{lang === 'fa' ? 'زمان پردازش بازگشت وجه تا ۷ روز کاری است.' : 'Refund processing takes up to 7 business days.'}</li>
           </ul>
         </div>
       </div>

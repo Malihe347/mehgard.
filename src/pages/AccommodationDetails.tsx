@@ -60,6 +60,13 @@ export default function AccommodationDetails() {
               <p className="mt-3 text-sm leading-7 text-white/75">{c.booking}</p>
               <button type="button" onClick={() => alert(ui.sent)} className="mt-6 w-full rounded-full bg-white px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-white/90">{ui.book}</button>
             </div>
+            <section className="mt-4 rounded-[2rem] border border-white/10 bg-[#455230] p-4">
+              <h2 className="text-sm font-bold text-white">{lang === 'fa' ? 'نظرات مشتریان' : 'Customer Reviews'}</h2>
+              <div className="mt-3 space-y-2">
+                <div className="rounded-xl bg-white/5 p-3 text-xs leading-5 text-white/75">{"★★★★★ " + (lang === 'fa' ? 'اقامت تمیز و آرام بود، حتماً برمی‌گردیم.' : 'Clean and calm stay, we will definitely return.')}</div>
+                <div className="rounded-xl bg-white/5 p-3 text-xs leading-5 text-white/75">{"★★★★☆ " + (lang === 'fa' ? 'موقعیت خوب و دسترسی راحت.' : 'Good location and easy access.')}</div>
+              </div>
+            </section>
           </aside>
         </div>
       </div>

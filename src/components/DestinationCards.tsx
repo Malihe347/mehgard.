@@ -18,9 +18,10 @@ function Stars({ value, onPick }: { value: number; onPick?: (n: number) => void 
 interface DestinationCardsProps {
   limit?: number
   trips?: Trip[]
+  onClose?: () => void
 }
 
-export default function DestinationCards({ limit, trips }: DestinationCardsProps) {
+export default function DestinationCards({ limit, trips, onClose }: DestinationCardsProps) {
   const { lang } = useLang()
   const [ratings, setRatings] = useState<Record<string, number>>({})
   const t = lang === 'fa'
@@ -35,6 +36,9 @@ export default function DestinationCards({ limit, trips }: DestinationCardsProps
       <div className="page-container mb-8">
         <span className="text-sm font-semibold text-sage">{t.kicker}</span>
         <h2 className="mt-2 text-[1.7rem] font-semibold leading-tight text-[#c6c7c4] font-['Vazirmatn','Inter',sans-serif] sm:text-3xl sm:font-extrabold sm:leading-normal sm:italic">{t.title}</h2>
+        {onClose && (
+          <button type="button" aria-label="Close" onClick={onClose} className="group mt-4 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-black/35 text-lg leading-none text-white backdrop-blur transition hover:bg-black/50"><span aria-hidden className="transition-colors group-hover:text-red-500 group-active:text-red-500">×</span></button>
+        )}
       </div>
 
       <div className="page-container relative">

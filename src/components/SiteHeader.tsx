@@ -7,8 +7,6 @@ export default function SiteHeader() {
   const { lang, setLang, t } = useLang()
   const [open, setOpen] = useState(false)
 const links = [
-    { to: '/destinations', label: t.nav.destinations },
-    { to: '/accommodations', label: t.nav.stays },
     { to: '/about', label: t.nav.about },
     { to: '/contact', label: lang === 'fa' ? 'پشتیبانی' : 'Support' },
     { to: '/reviews', label: lang === 'fa' ? 'نظرات مسافران' : "People's Reviews" },

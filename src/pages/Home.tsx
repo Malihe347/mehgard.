@@ -10,6 +10,11 @@ export default function Home() {
   const navigate = useNavigate()
   useEffect(() => {
     const state = location.state as { scrollTo?: string } | null
+    if (state?.scrollTo === 'categories') {
+      const el = document.getElementById('categories')
+      if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' })
+      window.history.replaceState({}, document.title)
+    }
     if (state?.scrollTo === 'destinations') {
       const el = document.getElementById('destinations')
       if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' })

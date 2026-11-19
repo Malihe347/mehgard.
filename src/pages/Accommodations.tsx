@@ -1,15 +1,17 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useLang } from '../components/LanguageContext'
 import { accommodations } from '../data/accommodations'
 
 export default function Accommodations() {
   const { lang, t } = useLang()
+  const navigate = useNavigate()
   return (
     <main className="page-container pb-16 pt-40 sm:pt-44">
       <div className="mb-10">
         <span className="text-sm font-semibold text-[#c6c7c4]">{t.staysPage.kicker}</span>
         <h1 className="mt-2 text-3xl font-extrabold text-[#c6c7c4] sm:text-4xl">{t.staysPage.title}</h1>
         <p className="mt-3 max-w-2xl text-sm leading-7 text-[#c6c7c4]">{t.staysPage.desc}</p>
+        <button type="button" aria-label="Close" onClick={() => navigate('/', { state: { scrollTo: 'categories' } })} className="group mt-4 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-black/35 text-lg leading-none text-white backdrop-blur transition hover:bg-black/50"><span aria-hidden className="transition-colors group-hover:text-red-500 group-active:text-red-500">×</span></button>
       </div>
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {accommodations.map((stay) => {

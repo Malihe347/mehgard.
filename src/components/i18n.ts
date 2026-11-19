@@ -45,11 +45,6 @@ categories: [
       imageAlt: 'عکاس حرفه‌ای تور در طبیعت',
       text: 'یکی از مزیت‌های ویژه تیم ما همراهی یک عکاس حرفه‌ای در تورهای گروهی است؛ کسی که لحظه‌های ماندگار و قاب‌های زیبای شما را در طول سفر ثبت می‌کند تا خاطره‌هایتان ماندگارتر شوند.',
     },
-    destinationsPage: {
-      kicker: 'مقاصد',
-      title: 'تورها و مقصدهای منتخب',
-      desc: 'هر مقصد به صفحه جزئیات اختصاصی خود متصل است.',
-    },
     staysPage: {
       kicker: 'اقامتگاه‌ها',
       title: 'اقامتگاه‌های منتخب طبیعت',
@@ -118,11 +113,6 @@ categories: [
       image: '/img/photographer01.jpg',
       imageAlt: 'Professional tour photographer in nature',
       text: 'One of our team’s special advantages is having a dedicated professional photographer who accompanies group tours to capture memorable moments and beautiful photos of our guests throughout the journey.',
-    },
-    destinationsPage: {
-      kicker: 'Destinations',
-      title: 'Featured tours & destinations',
-      desc: 'Each destination links to its own dedicated details page.',
     },
     staysPage: {
       kicker: 'Accommodations',

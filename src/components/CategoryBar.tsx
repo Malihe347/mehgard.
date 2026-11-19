@@ -5,12 +5,12 @@ import { useLang } from './LanguageContext'
 export default function CategoryBar() {
   const { t } = useLang()
   return (
-    <section aria-label="Categories" className="border-y border-black/15">
+    <section id="categories" aria-label="Categories" className="border-y border-black/15">
       <div className="page-container py-4">
         <div className="flex flex-col gap-2 md:hidden">
           {t.categories.map((c, i) => (
             <motion.div key={c.id} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.04 }}>
-              <Link to={c.to} className="flex items-center gap-2 rounded-xl border border-black px-3 py-2 text-sm font-medium text-black shadow-sm transition hover:border-black hover:bg-sage hover:text-white">
+              <Link to={c.to} className="flex items-center gap-2 rounded-xl border border-black bg-cat-mobile px-3 py-2 text-sm font-medium text-black shadow-sm transition hover:border-black hover:bg-sage hover:text-white">
                 <span aria-hidden className="text-base text-black">{c.icon}</span>
                 <span className="text-black">{c.label}</span>
               </Link>

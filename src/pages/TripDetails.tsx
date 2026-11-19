@@ -130,7 +130,7 @@ export default function TripDetails() {
             </div>
           </section>
 
-          <section className="grid gap-4 sm:grid-cols-2">
+          <section className="grid grid-cols-2 gap-3 sm:gap-4">
             <div className="rounded-[1.75rem] border border-white/10 bg-[var(--card-bg)] p-6">
               <h2 className="text-lg font-bold text-white">{ui.amenities}</h2>
               <ul className="mt-4 space-y-2 text-sm text-white/72">{c.amenities.map((a) => <li key={a}>• {a}</li>)}</ul>
@@ -169,6 +169,14 @@ export default function TripDetails() {
             <button type="button" className="mt-3 w-full rounded-full border border-white/20 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20">🎁کد تخفیف</button>
           </div>
         </aside>
+        <section className="mt-6 rounded-[1.75rem] border border-white/10 bg-[var(--card-bg)] p-4">
+          <h2 className="text-sm font-bold text-white">{lang === 'fa' ? 'نظرات مشتریان' : 'Customer Reviews'}</h2>
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <div className="rounded-xl bg-white/5 p-3 text-xs leading-5 text-white/75">{"★★★★★ " + (lang === 'fa' ? 'تجربه عالی بود، راهنما بسیار حرفه‌ای و مسیرها دقیق بود.' : 'Great experience, very professional guide and accurate itinerary.')}</div>
+            <div className="rounded-xl bg-white/5 p-3 text-xs leading-5 text-white/75">{"★★★★☆ " + (lang === 'fa' ? 'اقامت تمیز و برنامه‌ریزی منظم. دوباره سفر می‌کنم.' : 'Clean stay and well-organized plan. Would travel again.')}</div>
+            <div className="rounded-xl bg-white/5 p-3 text-xs leading-5 text-white/75">{"★★★★★ " + (lang === 'fa' ? 'ارزشش را داشت؛ پشتیبانی سریع پاسخ داد.' : 'Worth it; support responded quickly.')}</div>
+          </div>
+        </section>
       </div>
     </div>
   )
