@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
 import SiteHeader from './components/SiteHeader'
 import CrescentFooter from './components/CrescentFooter'
 import Home from './pages/Home'
@@ -15,10 +16,21 @@ import SearchResults from './pages/SearchResults'
 import NotFound from './pages/NotFound'
 import { LanguageProvider } from './components/LanguageContext'
 
+// Ensures the page always opens at the very top (Hero section) on load,
+// navigation, refresh, and back/forward, without any scroll animation.
+function ScrollToTop() {
+  const { pathname, key, hash, search } = useLocation()
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+  }, [pathname, key, hash, search])
+  return null
+}
+
 export default function App() {
   return (
     <LanguageProvider>
       <BrowserRouter>
+        <ScrollToTop />
         <div className="min-h-screen bg-transparent text-slate-100">
           <SiteHeader />
           <Routes>

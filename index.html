@@ -10,6 +10,18 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=Vazirmatn:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        // Always open the site at the very top (Hero section).
+        // Disable browser scroll-position restoration so a previous scroll
+        // position is never restored on load, refresh, or back/forward.
+        try {
+          history.scrollRestoration = 'manual'
+        } catch (e) {}
+        // Set the initial scroll position to 0 instantly (no animation).
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>
