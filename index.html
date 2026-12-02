@@ -11,16 +11,9 @@
       rel="stylesheet"
     />
     <script>
-      (function () {
-        // Always open the site at the very top (Hero section).
-        // Disable browser scroll-position restoration so a previous scroll
-        // position is never restored on load, refresh, or back/forward.
-        try {
-          history.scrollRestoration = 'manual'
-        } catch (e) {}
-        // Set the initial scroll position to 0 instantly (no animation).
-        window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
-      })()
+      // Always open the site at the very top (Hero section) on load.
+      // Set the initial scroll position to 0 instantly (no animation).
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     </script>
   </head>
   <body>
